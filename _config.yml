@@ -7,6 +7,10 @@ plugins:
   - jekyll-feed
 minimal_mistakes_skin: dark
 
+markdown: kramdown
+kramdown:
+  input: GFM
+
 defaults:
   - scope:
       path: ""

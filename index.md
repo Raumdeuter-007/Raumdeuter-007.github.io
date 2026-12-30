@@ -6,6 +6,7 @@ permalink: /
   #page-title { display: none; }
   .archive h2 { margin-top: 1.5rem; }
 </style>
+
 <h2>Computer Science</h2>
 {% for post in site.categories['cs'] %}
   {% include archive-single.html %}
